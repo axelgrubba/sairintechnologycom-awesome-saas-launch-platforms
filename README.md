@@ -130,6 +130,7 @@ Directories, press, slow queues     Product Hunt                 DevHunt, Peerli
 
 ## 🗂️ SaaS & Software Directories
 
+- **[Findstack](https://www.findstack.com/products/add/new)** — B2B software directory where buyers compare SaaS and AI tools by reviews, pricing and features. Free listing (reviewed before it goes live, or instant with a Findstack badge); paid plans add a dofollow link and featured placement. _(checked 2026-12-03)_
 - **[SaaSHub](https://www.saashub.com/services/submit)** — Independent software marketplace. Free submission with an approval queue; list your competitors on the form or it drops to the back of the queue. Released products only (no waiting lists). _(checked 2026-11-28)_
 - **[Software Suggest](https://www.softwaresuggest.com/vendors)** — See India section. _(checked 2026-11-28)_
 
